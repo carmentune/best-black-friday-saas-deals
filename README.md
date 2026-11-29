@@ -154,6 +154,7 @@ Welcome to the curated directory for the **best Black Friday SaaS deals 2026**. 
 | **Grai** | Offline cadence gate that flags AI-writing tells in drafts before clients do, with a live verification link for client work. | [30% off your first billing cycle on Solo Offline ($79/yr) and Agency Protocol ($99/mo, $790/yr) with code BF2026, Nov 24 to Nov 30, 2026](https://grai.page) |
 | **EarlyLore** | AI product discovery and competitive intelligence across 540K+ products, website traffic histories, Design DNA, and 14 MCP tools. | [25% off Annual Year 1 (Pro $144 → $108/yr, Max $384 → $288/yr) with code `BF2026` (auto-applied), Nov 24 – Nov 30 PT](https://earlylore.com/pricing) |
 | **Bordfeed** | Job data API for agents and builders: 500k+ live jobs from company hiring pages, refreshed nightly, via REST API, webhooks, email or MCP. | [50% off your first 3 months on any plan (Pro $79 → $39.50/mo) with code `BFCM50`, new subscriptions only, Nov 27 – Dec 4](https://bordfeed.com/black-friday?utm_source=github&utm_medium=bf_list&utm_campaign=carmentune) |
+| **ProWebLook** | Developer verification & data API suite (WhatsApp Checker, Phone Validator, Email Verifier, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) + 19-tool Remote MCP Server & n8n/Make/Zapier integrations. | [30% off all never-expiring one-time credit packs & subscriptions (up to 44% off Annual) with code `BFCM2026`, Nov 29 – Dec 16](https://proweblook.com/pricing?utm_source=github&utm_medium=bf_list&utm_campaign=carmentune) |
 
 ## 📞 Communication & VoIP
 
