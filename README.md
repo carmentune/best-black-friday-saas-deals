@@ -123,6 +123,7 @@ Welcome to the curated directory for the **best Black Friday SaaS deals 2026**. 
 | **Shorvo** | Windows desktop app that turns a script into a finished vertical YouTube Short (footage, AI voiceover and captions); first 3 videos free. | [40% off Pro Lifetime, a one-time license: $77.40 instead of $129 with code `BF40`, until Dec 10](https://shorvostudio.com/?utm_source=bfdeals_carmentune&utm_medium=listing&utm_campaign=bf40) |
 | **FireCut** | AI video editing plugin for Premiere Pro & DaVinci Resolve. | [50% off new annual plans (Max $29.50/mo vs $59, Pro $17/mo vs $34, billed yearly), no code needed, until Nov 30](https://firecut.ai/pricing/all/) |
 | **Krumzi** | Web app that designs editable flyers, social posts, carousels and video from a one-line description. | [60% off the first year of yearly plans (Starter $76, Pro $156, Studio $356), no code needed, Nov 20–Dec 1](https://www.krumzi.com/pricing) |
+| **Molyin** | All-in-one AI studio for video (Seedance 2.5, Kling 4.0, Veo 3.1), images (GPT Image 2.6, Seedream 5.5), and music (Suno 6) under one credit pool. | [Up to 60% off annual plans (from $7.99/mo) & 20% off never-expire credit packs, auto-applied through Dec 8](https://molyin.com/black-friday?utm_source=github_bfcm) |
 
 ## 🤖 Automation, Chatbots & AI Tools
 
