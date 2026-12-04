@@ -153,6 +153,7 @@ Welcome to the curated directory for the **best Black Friday SaaS deals 2026**. 
 | **Wrike** | Versatile project management and collaboration workspace. | [*[Deal TBA]*](https://get.wrike.com/try-for-free) |
 | **Signable** | Simple and secure electronic signature solution. | [*[Deal TBA]*](https://try.signable.co.uk/try-for-free) |
 | **Proton** | Privacy-first encrypted email and VPN services. | [*[40% off all annual Proton Workspace subscriptions]*](https://now.getproton.me/4fqhzkz1ve4y-ojmzz6) |
+| **Scanify** | Checks links, files, QR codes and IPs for scams and malware. | [Christmas offer through Jan 9, 2027 (UTC)](https://scanify.to/pricing) · 50% off Lifetime Pro ($59 → $29.50) and the 7-day pass ($5 → $2.50). Monthly Pro is 30% off ($6.99/month for 3 months, then $10/month). |
 | **Miro** | Collaborative digital workspace and online whiteboard. | [*[20% off annual business plans with promo codes like 1AK2D5IC or WELCOME20]*](https://ps.miro-affiliate.com/deals) |
 | **OffSeq Threat Radar** | Live CVE, CISA KEV and exploit intelligence with API, MCP server, SBOM scans and alerts. | [50% off the first month or first year of any plan, applied automatically, until Dec 1](https://radar.offseq.com/pricing) |
 | **OffSeq Breach** | Leaked-credential monitoring for your company domains across breach datasets, forums and Telegram. | [50% off the first billing period with code BLACK, until Dec 2](https://breach.offseq.com/en#pricing) |
