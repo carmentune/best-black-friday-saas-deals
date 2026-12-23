@@ -155,7 +155,7 @@ Welcome to the curated directory for the **best Black Friday SaaS deals 2026**. 
 | **EarlyLore** | AI product discovery and competitive intelligence across 540K+ products, website traffic histories, Design DNA, and 14 MCP tools. | [25% off Annual Year 1 (Pro $144 → $108/yr, Max $384 → $288/yr) with code `BF2026` (auto-applied), Nov 24 – Nov 30 PT](https://earlylore.com/pricing) |
 | **Bordfeed** | Job data API for agents and builders: 500k+ live jobs from company hiring pages, refreshed nightly, via REST API, webhooks, email or MCP. | [50% off your first 3 months on any plan (Pro $79 → $39.50/mo) with code `BFCM50`, new subscriptions only, Nov 27 – Dec 4](https://bordfeed.com/black-friday?utm_source=github&utm_medium=bf_list&utm_campaign=carmentune) |
 | **Screenpipe** | Open-source local screen and audio memory for Claude, Codex, Cursor, and AI workflows over MCP (macOS, Windows, Linux). | [20% off first year of annual plans (Business $400/seat, Basic $200), auto-applied through Nov 30](https://screenpipe.com/black-friday?utm_source=github&utm_medium=deal-list&utm_campaign=black_friday_2026&utm_content=carmentune) |
-| **Lidnight** | Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. | [50% off one-time license (1-Mac $9.99 → $5.00, 3-Mac $14.99 → $7.50) with code `NY50`, Jan 1 – Jan 14, 2027](https://lidnight.app/en/buy/?from=sad-c-carmen) |
+| **Lidnight** | Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. | [50% off one-time license (1-Mac $9.99 → $5.00, 3-Mac $14.99 → $7.50), Jan 1 – Jan 14, 2027. No code needed. The discount applies automatically.](https://lidnight.app/en/buy/?from=sad-c-carmen) |
 
 ## 📞 Communication & VoIP
 
